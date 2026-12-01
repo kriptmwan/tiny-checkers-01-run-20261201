@@ -13,7 +13,7 @@ another.
 ## How it plays
 
 `main.py` is the whole engine: a 32-square board, negamax alpha-beta with
-iterative deepening to a fixed node budget (8,000 nodes a move, never a
+iterative deepening to a fixed node budget (20,000 nodes a move, never a
 clock, so every trial replays move for move), a transposition table,
 quiescence through forced captures, capture-first ordering, and an
 evaluation of material plus piece-square terms. It only ever sends a move
